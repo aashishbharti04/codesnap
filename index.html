@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeSnap — Turn Code into Beautiful Images</title>
+  <meta name="description" content="Create beautiful, shareable images of your source code. Pick a theme and background, then export a crisp PNG — 100% in your browser, no uploads." />
+  <meta name="theme-color" content="#0b0e14" />
+  <meta property="og:title" content="CodeSnap — Turn Code into Beautiful Images" />
+  <meta property="og:description" content="Beautiful code screenshots with syntax themes, gradients, and one-click PNG export. Fully client-side." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://aashishbharti04.github.io/codesnap/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#stage">Skip to content</a>
+
+  <header class="topbar">
+    <div class="brand">✂️ Code<span class="accent">Snap</span></div>
+    <div class="topbar-right">
+      <span class="priv">🔒 100% in-browser</span>
+      <a class="nav-link" href="https://github.com/aashishbharti04/codesnap" target="_blank" rel="noopener">GitHub</a>
+      <button class="icon-btn" id="btn-theme" aria-label="Toggle app theme">🌙</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="controls" aria-label="Settings">
+      <section class="ctl">
+        <label class="ctl-label" for="lang">Language</label>
+        <select id="lang" class="select"></select>
+      </section>
+
+      <section class="ctl">
+        <span class="ctl-label">Theme</span>
+        <div id="themes" class="swatches"></div>
+      </section>
+
+      <section class="ctl">
+        <span class="ctl-label">Background</span>
+        <div id="backgrounds" class="swatches"></div>
+        <div class="row gap">
+          <button class="mini" data-bgmode="solid">Solid</button>
+          <input type="color" id="bgColor" class="col-pick" value="#667eea" />
+          <button class="mini" data-bgmode="transparent">Transparent</button>
+        </div>
+      </section>
+
+      <section class="ctl">
+        <label class="slider-label">Padding <span id="v-pad"></span></label>
+        <input type="range" id="padding" min="0" max="128" step="4" />
+        <label class="slider-label">Font size <span id="v-font"></span></label>
+        <input type="range" id="fontSize" min="11" max="24" step="1" />
+        <label class="slider-label">Corner radius <span id="v-rad"></span></label>
+        <input type="range" id="radius" min="0" max="28" step="1" />
+      </section>
+
+      <section class="ctl">
+        <label class="ctl-label" for="title">Window title</label>
+        <input id="title" class="input" placeholder="app.js" />
+        <div class="toggles">
+          <label class="check"><input type="checkbox" id="shadow" /> Drop shadow</label>
+          <label class="check"><input type="checkbox" id="dots" /> Window dots</label>
+          <label class="check"><input type="checkbox" id="lineNumbers" /> Line numbers</label>
+        </div>
+      </section>
+
+      <section class="ctl export">
+        <div class="row gap">
+          <label class="ctl-label" for="scale">Scale</label>
+          <select id="scale" class="select sm"><option value="1">1×</option><option value="2" selected>2×</option><option value="3">3×</option></select>
+        </div>
+        <button class="btn btn-primary" id="btn-download">⬇ Download PNG</button>
+        <button class="btn" id="btn-copy">⧉ Copy image</button>
+        <p id="export-msg" class="msg"></p>
+      </section>
+    </aside>
+
+    <div class="stage-wrap">
+      <div id="stage" class="stage">
+        <div id="card" class="card">
+          <div class="win-head">
+            <span class="dots" id="dotsEl"><i class="d r"></i><i class="d y"></i><i class="d g"></i></span>
+            <span class="win-title" id="cardTitle">app.js</span>
+            <span class="dots ghost"></span>
+          </div>
+          <div class="win-body">
+            <div id="gutter" class="gutter" aria-hidden="true"></div>
+            <div class="editor">
+              <pre class="hl" aria-hidden="true"><code id="hlcode"></code></pre>
+              <textarea id="code" class="code-input" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Code to render"></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

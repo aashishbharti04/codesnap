@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#667eea"/><stop offset="1" stop-color="#764ba2"/></linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  </defs>
+  <rect width="1000" height="600" fill="#0b0e14"/>
+
+  <!-- topbar -->
+  <text x="24" y="38" fill="#e6edf3" font-size="20" font-weight="900">✂️ Code<tspan fill="#f472b6">Snap</tspan></text>
+  <text x="800" y="38" fill="#818cf8" font-size="12.5" font-weight="600">🔒 100% in-browser</text>
+  <line x1="0" y1="58" x2="1000" y2="58" stroke="#232c3b"/>
+
+  <!-- controls panel -->
+  <rect x="0" y="58" width="300" height="542" fill="#11161f"/>
+  <line x1="300" y1="58" x2="300" y2="600" stroke="#232c3b"/>
+  <text x="20" y="92" fill="#8a97a8" font-size="11" font-weight="700" letter-spacing="1">LANGUAGE</text>
+  <rect x="20" y="100" width="260" height="36" rx="9" fill="#0b0e14" stroke="#232c3b"/><text x="34" y="123" fill="#e6edf3" font-size="13">JavaScript</text>
+
+  <text x="20" y="166" fill="#8a97a8" font-size="11" font-weight="700" letter-spacing="1">THEME</text>
+  <g>
+    <rect x="20" y="176" width="44" height="36" rx="9" fill="#1e1e2e" stroke="#f472b6" stroke-width="2"/><text x="34" y="199" fill="#cba6f7" font-size="12" font-weight="800">Aa</text>
+    <rect x="72" y="176" width="44" height="36" rx="9" fill="#282a36"/><text x="86" y="199" fill="#ff79c6" font-size="12" font-weight="800">Aa</text>
+    <rect x="124" y="176" width="44" height="36" rx="9" fill="#2e3440"/><text x="138" y="199" fill="#81a1c1" font-size="12" font-weight="800">Aa</text>
+    <rect x="176" y="176" width="44" height="36" rx="9" fill="#0d1117"/><text x="190" y="199" fill="#ff7b72" font-size="12" font-weight="800">Aa</text>
+    <rect x="228" y="176" width="44" height="36" rx="9" fill="#fbfbfd"/><text x="242" y="199" fill="#a626a4" font-size="12" font-weight="800">Aa</text>
+  </g>
+
+  <text x="20" y="242" fill="#8a97a8" font-size="11" font-weight="700" letter-spacing="1">BACKGROUND</text>
+  <g>
+    <rect x="20" y="252" width="44" height="36" rx="9" fill="url(#aurora)" stroke="#f472b6" stroke-width="2"/>
+    <rect x="72" y="252" width="44" height="36" rx="9" fill="#2193b0"/>
+    <rect x="124" y="252" width="44" height="36" rx="9" fill="#f5576c"/>
+    <rect x="176" y="252" width="44" height="36" rx="9" fill="#0ba360"/>
+    <rect x="228" y="252" width="44" height="36" rx="9" fill="#4facfe"/>
+  </g>
+
+  <g font-size="12.5" fill="#8a97a8">
+    <text x="20" y="330">Padding</text><text x="260" y="330" fill="#e6edf3" text-anchor="end">64px</text>
+    <rect x="20" y="340" width="252" height="4" rx="2" fill="#232c3b"/><circle cx="150" cy="342" r="7" fill="#f472b6"/>
+    <text x="20" y="372">Font size</text><text x="260" y="372" fill="#e6edf3" text-anchor="end">14px</text>
+    <rect x="20" y="382" width="252" height="4" rx="2" fill="#232c3b"/><circle cx="120" cy="384" r="7" fill="#f472b6"/>
+  </g>
+  <rect x="20" y="430" width="252" height="40" rx="10" fill="url(#btn)"/><text x="146" y="455" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">⬇ Download PNG</text>
+  <rect x="20" y="480" width="252" height="40" rx="10" fill="#1a212e" stroke="#232c3b"/><text x="146" y="505" fill="#e6edf3" font-size="14" font-weight="700" text-anchor="middle">⧉ Copy image</text>
+
+  <!-- stage with gradient + code card -->
+  <rect x="300" y="58" width="700" height="542" fill="url(#aurora)"/>
+  <g>
+    <rect x="404" y="180" width="496" height="290" rx="14" fill="#1e1e2e"/>
+    <!-- window head -->
+    <circle cx="428" cy="208" r="6" fill="#ff5f56"/><circle cx="446" cy="208" r="6" fill="#ffbd2e"/><circle cx="464" cy="208" r="6" fill="#27c93f"/>
+    <text x="652" y="212" fill="#8b8b9e" font-size="12" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif">app.js</text>
+    <!-- code -->
+    <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14">
+      <text x="436" y="252" fill="#6c7086">// CodeSnap — beautiful code images</text>
+      <text x="436" y="278"><tspan fill="#cba6f7">export</tspan><tspan fill="#cba6f7"> function</tspan><tspan fill="#89b4fa"> greet</tspan><tspan fill="#bac2de">(</tspan><tspan fill="#cdd6f4">name </tspan><tspan fill="#bac2de">= </tspan><tspan fill="#a6e3a1">"world"</tspan><tspan fill="#bac2de">) {</tspan></text>
+      <text x="436" y="304"><tspan fill="#cba6f7">  const</tspan><tspan fill="#cdd6f4"> msg </tspan><tspan fill="#bac2de">= </tspan><tspan fill="#a6e3a1">`Hello, ${name}!`</tspan><tspan fill="#bac2de">;</tspan></text>
+      <text x="436" y="330"><tspan fill="#cdd6f4">  console</tspan><tspan fill="#bac2de">.</tspan><tspan fill="#89b4fa">log</tspan><tspan fill="#bac2de">(</tspan><tspan fill="#cdd6f4">msg</tspan><tspan fill="#bac2de">);</tspan></text>
+      <text x="436" y="356"><tspan fill="#cba6f7">  return</tspan><tspan fill="#cdd6f4"> msg</tspan><tspan fill="#bac2de">;</tspan></text>
+      <text x="436" y="382" fill="#bac2de">}</text>
+      <text x="436" y="420"><tspan fill="#89b4fa">greet</tspan><tspan fill="#bac2de">(</tspan><tspan fill="#a6e3a1">"CodeSnap"</tspan><tspan fill="#bac2de">);</tspan></text>
+    </g>
+  </g>
+</svg>
